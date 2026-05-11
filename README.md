@@ -128,29 +128,37 @@ Strategic Communications
 
 PROJECTS
 
-EchoConnect Front Desk System
+EchoConnect Front Desk System (emotional intelligence Operations system)
 
 AI-driven hospitality operations platform designed to improve:
 
-Guest sentiment analysis
+blacklisted2Blessed  (credit repairs solutions)
 
-Front desk communication
+Affiliate Plus HQ  (Affiliate Market platform)
 
-Service accountability
+crypto2bank-Verify  (verification infrastructure)
 
-Customer experience tracking
+Medical Scan Ai  (Read Xray,Mri petscan etc giving medical professinal assist)
 
-Hotel Advocacy Network (HAN)
+Hotel Advocacy Network (HAN)  (Non profit)
 
 Hospitality-focused advocacy initiative centered on:
 
-Worker support
+HTAP  (Housing Transparency platform)
 
 Guest safety
 
 Ethical hospitality standards
 
 Trauma-informed operational practices
+
+Notary Ai  (Notarize App subscription based)
+
+curriculum one  ( All in one learning path preK and beyond Super tutor)
+
+Vilante  ( Revenue Cover software)
+
+and more.
 
 EDUCATION
 

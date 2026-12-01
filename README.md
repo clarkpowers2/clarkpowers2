@@ -1,205 +1,21 @@
-Nathaniel Clarke
+# Nathaniel Clarke
 
-Manhattan, New York
-fndrn.clarke@hccgsa.com 
-LinkedIn: Available Upon Request
-Portfolio: Available Upon Request
+I want to know whether AI can reliably carry guest concerns and staff commitments from one hotel shift to the next, without inventing details, while a person still makes the call.
 
-PROFESSIONAL SUMMARY
+I founded HCCGSA LLC in New York. I've worked in hotel guest services and spent years as a frequent hotel guest, and I kept seeing the same failure: a promised callback, a pending repair or a room move gets lost at shift change, and the guest has to explain it all again. Most of my code tries to fix that. Lately I've been learning to test it the way researchers do.
 
-Strategic hospitality and technology professional with experience in operations, guest services, systems development, and organizational leadership. Founder of hospitality-focused advocacy and AI initiatives designed to improve guest experience, operational accountability, and workforce support through ethical technology solutions.
+## What I'm working on
 
-Skilled in cross-functional communication, crisis management, operational coordination, customer relations, and AI-driven systems planning. Recognized for leadership under pressure, innovative thinking, and the ability to bridge human-centered service with emerging technology.
+- **Shift-handoff evaluation.** shift-handoff-eval (in progress, not yet public) measures how many open items an AI handoff keeps, how often it adds something that never happened, and whether it flags uncertain items for a person.
+- **Testing AI against a baseline.** [haven-ops-simulator](https://github.com/clarkpowers2/haven-ops-simulator) scores Haven Memory OS, a hotel memory system I'm building (still in development), against a manual baseline on 30 synthetic scenarios, with seeded runs and an evaluator kept separate from the system it tests.
+- **Tested backend and product code.** [hccgsa-super-station](https://github.com/clarkpowers2/hccgsa-super-station) (Cloudflare Workers, D1, Workers AI transcription) and [Director-AI](https://github.com/clarkpowers2/Director-AI) (AI-assisted video production).
 
-CORE COMPETENCIES
+## How I work
 
-Hospitality Operations
+TypeScript and JavaScript on Cloudflare Workers and Supabase, calling Claude, GPT, Gemini, Grok and Llama models through their APIs. I write the spec and the evaluation plan first, use AI coding agents to help build, and review every change before it merges.
 
-AI Systems Planning
+## Research interests
 
-Guest Experience Management
+Organizational memory and handoffs, faithful summarization (keeping what matters, adding nothing false), human-in-the-loop escalation, and safety in customer-facing AI.
 
-Customer Success
-
-Crisis Resolution
-
-Operational Strategy
-
-Front Desk Operations
-
-Team Leadership
-
-Workflow Optimization
-
-Conflict De-escalation
-
-Process Improvement
-
-Public Communication
-
-Emotional Intelligence
-
-Startup Development
-
-Advocacy & Community Engagement
-
-PROFESSIONAL EXPERIENCE
-
-Founder & Systems Strategist
-
-EchoConnect Front Desk System / Hotel Advocacy Network (HAN)
-New York, NY | 2024 – Present
-
-Developed the concept and operational framework for an AI-powered hospitality intelligence platform focused on guest sentiment, accountability, and service optimization.
-
-Designed trauma-informed communication models for hospitality environments.
-
-Built strategic plans for hospitality workforce advocacy and guest protection initiatives.
-
-Conducted market research and systems analysis related to hospitality technology modernization.
-
-Created operational concepts integrating AI tools with customer service workflows.
-
-
-Hospitality & Guest Services Professional
-
-Independent Hospitality Operations Experience
-Philadelphia, PA / New York, NY | Multiple Years
-
-Managed customer-facing operations in fast-paced hospitality environments.
-
-Handled guest concerns, service recovery, and conflict resolution with professionalism and efficiency.
-
-Coordinated communication between guests, staff, and management teams.
-
-Maintained high standards of guest satisfaction and operational consistency.
-
-Supported front desk operations, intake procedures, and customer engagement.
-
-
-Consultant & Independent Operations Support
-
-Freelance / Independent Projects
-Remote | 2020 – Present
-
-Assisted individuals and organizations with operational communication, client engagement, and administrative support.
-
-Developed strategic concepts related to service improvement and organizational workflow systems.
-
-Supported digital communications and client-facing coordination efforts.
-
-TECHNICAL SKILLS
-
-Technology & AI
-
-AI Workflow Design
-
-Prompt Engineering
-
-Conversational AI Systems
-
-SaaS Product Planning
-
-Digital Operations Strategy
-
-Software & Tools
-
-Microsoft Office Suite
-
-Google Workspace
-
-CRM Platforms
-
-Digital Communication Systems
-
-Research & Documentation Tools
-
-Business & Operations
-
-Team Coordination
-
-Customer Relations
-
-Operations Planning
-
-Administrative Support
-
-Strategic Communications
-
-PROJECTS
-
-EchoConnect Front Desk System (emotional intelligence Operations system)
-
-AI-driven hospitality operations platform designed to improve:
-
-blacklisted2Blessed  (credit repairs solutions)
-
-Affiliate Plus HQ  (Affiliate Market platform)
-
-crypto2bank-Verify  (verification infrastructure)
-
-Medical Scan Ai  (Read Xray,Mri petscan etc giving medical professinal assist)
-
-Hotel Advocacy Network (HAN)  (Non profit)
-
-Hospitality-focused advocacy initiative centered on:
-
-HTAP  (Housing Transparency platform)
-
-Guest safety
-
-Ethical hospitality standards
-
-Trauma-informed operational practices
-
-Notary Ai  (Notarize App subscription based)
-
-curriculum one  ( All in one learning path preK and beyond Super tutor)
-
-Vilante  ( Revenue Cover software)
-
-and more.
-
-EDUCATION
-
-High School Diploma / Equivalent
-Additional some college independent study in:
-
-Hospitality systems
-
-Artificial intelligence applications
-
-Organizational strategy
-
-Human-centered operations
-
-LEADERSHIP & STRENGTHS
-
-Strong interpersonal communication
-
-High-pressure problem solving
-
-Adaptability in complex environments
-
-Mission-driven leadership
-
-Human-centered strategic thinking
-
-Ethical systems innovation
-
-ADDITIONAL INFORMATION
-
-Available for:
-
-Operations roles
-
-Customer success positions
-
-Hospitality management tracks
-
-AI operations support roles
-
-Startup and innovation teams
-
-Administrative and coordination positions
-Professional background and portfolio initiatives informed by independent systems development and hospitality advocacy work. 
+ORCID: [0009-0005-5311-1358](https://orcid.org/0009-0005-5311-1358)
